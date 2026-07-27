@@ -1,0 +1,1 @@
+Learned the basics of Agentic Al, planning, prompt engineering, and building interactive Al assistants.
